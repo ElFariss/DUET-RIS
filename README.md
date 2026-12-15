@@ -1,5 +1,9 @@
 # DUET: Efficient Pairwise Search for Electromagnetically Coupled Meta-Atoms in Reconfigurable Intelligent Surfaces
 
+<p align="center">
+  <img src="assets/pipeline-overview.gif" alt="DUET-RIS Pairwise Search Pipeline Overview" width="100%">
+</p>
+
 Experiment scripts, pre-declared analysis plans, run records and manuscript source for the ACIIDS 2027 submission by M. F. El Hakim, A. D. H. Fadhlurrohman and W. Yahya (Universitas Brawijaya).
 
 **DUET** (Deadline-bounded Updates for Exact Two-flip search) configures a mutually coupled 1-bit RIS to maximise the worst user's rate under a hard CPU deadline. It scores every single flip and every pair flip exactly with rank-one and rank-two updates of the coupled multiport network, so it evaluates 62–445 times more candidates per deadline than ME-GA or NSGA-II.
